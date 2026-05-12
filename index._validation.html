@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5 Form Validation</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Registration Form</h1>
+    </header>
+
+    <main>
+
+        <form action="#">
+
+            <label for="fname">First Name:</label><br>
+            <input 
+                type="text"
+                id="fname"
+                name="fname"
+                required
+                pattern="[A-Za-z]{2,20}"
+                title="Only letters allowed (2-20 characters)"
+                placeholder="Enter first name">
+            <br><br>
+
+            <label for="lname">Last Name:</label><br>
+            <input 
+                type="text"
+                id="lname"
+                name="lname"
+                required
+                pattern="[A-Za-z]{2,20}"
+                title="Only letters allowed (2-20 characters)"
+                placeholder="Enter last name">
+            <br><br>
+
+            <label for="contact">Contact Number:</label><br>
+            <input 
+                type="tel"
+                id="contact"
+                name="contact"
+                required
+                pattern="[0-9]{10}"
+                title="Enter exactly 10 digits"
+                placeholder="10 digit mobile number">
+            <br><br>
+
+            <label for="landline">Landline Number:</label><br>
+            <input 
+                type="tel"
+                id="landline"
+                name="landline"
+                pattern="[0-9]{6,12}"
+                title="Enter 6 to 12 digits"
+                placeholder="Enter landline number">
+            <br><br>
+
+            <label for="password">Password:</label><br>
+            <input 
+                type="password"
+                id="password"
+                name="password"
+                required
+                pattern="(?=.*[A-Z])(?=.*[0-9]).{8,}"
+                title="Minimum 8 characters with 1 capital letter and 1 number"
+                placeholder="Min 8 chars, 1 capital & 1 number">
+            <br><br>
+
+            <label for="dob">Date of Birth:</label><br>
+            <input 
+                type="date"
+                id="dob"
+                name="dob"
+                required>
+            <br><br>
+
+            <label for="age">Age:</label><br>
+            <input 
+                type="number"
+                id="age"
+                name="age"
+                required
+                min="18"
+                max="60"
+                placeholder="Enter age">
+            <br><br>
+
+            <label>Gender:</label><br>
+
+            <input type="radio" id="male" name="gender" value="Male" required>
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+
+            <input type="radio" id="other" name="gender" value="Other">
+            <label for="other">Other</label>
+
+            <br><br>
+
+            <label for="address">Address:</label><br>
+            <textarea 
+                id="address"
+                name="address"
+                required
+                minlength="10"
+                maxlength="100"
+                placeholder="Enter address"></textarea>
+            <br><br>
+
+            <label for="city">City:</label><br>
+            <input 
+                type="text"
+                id="city"
+                name="city"
+                required
+                pattern="[A-Za-z ]{2,30}"
+                title="Only letters allowed"
+                placeholder="Enter city name">
+            <br><br>
+
+            <label for="pincode">Pincode:</label><br>
+            <input 
+                type="text"
+                id="pincode"
+                name="pincode"
+                required
+                pattern="[0-9]{6}"
+                title="Enter exactly 6 digits"
+                placeholder="6 digit pincode">
+            <br><br>
+
+            <label for="joining">Joining Date:</label><br>
+            <input 
+                type="date"
+                id="joining"
+                name="joining"
+                required>
+            <br><br>
+
+            <input 
+                type="checkbox"
+                id="confirm"
+                name="confirm"
+                required>
+
+            <label for="confirm">
+                I confirm that the above information is correct.
+            </label>
+
+            <br><br>
+
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>HTML5 Form Example</p>
+    </footer>
+
+</body>
+
+</html>
